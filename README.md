@@ -1,7 +1,7 @@
-# ai-journey
-My journey to becoming an AI researcher
+# AI Journey
 
+My journey to becoming an AI researcher.
 
 ## Progress
-- [ ] Day 1: Python basics, vectors
-- [ ] Day 2
+- [x] Day 1: Python basics, vectors
+- [ ] Day 2: Loops
